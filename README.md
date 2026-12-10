@@ -41,11 +41,11 @@ Python 기초와 알고리즘부터 SQL, 클라우드 데이터 웨어하우스,
 
 ### 한국·일본 지역별 합계출산율 비교와 머신러닝 예측 (팀, 2026.11)
 한국 17개 시도와 일본 47개 도도부현을 하나의 패널로 묶어 출산율 요인을 비교했습니다. 한국은 결혼(조혼인율·초혼연령)과 도시화, 일본은 고령화와 보육 여건이 크게 작용했고, 내년 예측 모델은 단순 예측보다 오차를 약 19% 줄였습니다. 결과는 [PDF 보고서](11_project2_fertility-kr-jp/한일출산율_보고서.pdf), Power BI, 브라우저용 HTML 대시보드로 정리했습니다.
-→ [11_project2_fertility-kr-jp](11_project2_fertility-kr-jp)
+→ [11_project2_fertility-kr-jp](11_project2_fertility-kr-jp) · 단독 저장소 [kmove-project2-fertility-kr-jp](https://github.com/jjjae0217/kmove-project2-fertility-kr-jp)
 
 ### 서울 지하철 2호선 역세권 부동산 분석 (팀, 2026.08 ~ 09)
 2호선 33개 역의 승하차 인원과 실거래가(매매·전월세) 약 80만 건을 결합해 "이용객이 많은 역일수록 집값이 높은가"를 분석했습니다. 저는 역세권 필터링, 지하철 데이터 결합, MySQL 정규화 DB와 분석 뷰(z-score 4분면, 피어슨 상관 직접 구현)를 맡았고 결과는 Power BI 대시보드로 정리했습니다.
-→ [06_project1_subway-realestate](06_project1_subway-realestate)
+→ [06_project1_subway-realestate](06_project1_subway-realestate) · 단독 저장소 [kmove-project1-subway-realestate](https://github.com/jjjae0217/kmove-project1-subway-realestate)
 
 ### theLook 이커머스 분석 대시보드 (2026.12)
 Streamlit에서 기간을 고르면 BigQuery 공개 데이터를 바로 조회해 매출·상품·고객·배송 KPI를 보여줍니다.
