@@ -49,3 +49,14 @@
 | `2호선_역세권_발표대본_최종.md` | 발표 대본 |
 | `나카무라_경필상_-_기획서_최종본.xlsx` | 프로젝트 기획서 |
 | `나카무라_경필상_WBS_최종본.xlsx` | WBS (업무 분해 구조) |
+
+## 코드
+
+전처리부터 Power BI 측정값까지 단계별 코드는 [`code/`](code) 폴더에 있습니다.
+
+| 단계 | 파일 |
+|---|---|
+| 역세권 필터링 | `code/01_filter/filter_line2.py` |
+| 부동산 × 지하철 결합 | `code/02_join/join_부동산_지하철.py`, `code/02_join/join_mysql.sql` |
+| MySQL DB·분석 뷰 | `code/03_mysql-db/01_schema.sql` ~ `04_analysis.sql` |
+| Power BI 측정값 | `code/04_powerbi/measures_24.dax` |
