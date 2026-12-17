@@ -1,13 +1,13 @@
 # K-Move 빅데이터 분석 기반 AI 알고리즘 개발자 연수과정 — 학습 기록
 
 메가스터디IT아카데미 「일본 빅데이터 분석 기반 AI 알고리즘 개발자 연수과정」에서 배운 내용을 날짜순으로 정리한 저장소입니다.
-Python 기초와 알고리즘부터 SQL, 클라우드 데이터 웨어하우스, 통계, 머신러닝, 대시보드, 팀 프로젝트 2개까지 수업 진도를 따라 커밋했습니다.
+Python 기초와 알고리즘부터 SQL, 클라우드 데이터 웨어하우스, 통계, 머신러닝, 대시보드, 팀 프로젝트 2개, PyTorch 기초까지 수업 진도를 따라 커밋했습니다.
 
 | 항목 | 내용 |
 |---|---|
 | 과정 | 일본 빅데이터 분석 기반 AI 알고리즘 개발자 연수과정 (K-Move) |
 | 교육기관 | 메가스터디IT아카데미 |
-| 정리 기간 | 2026.06.19 ~ 2026.12.10 |
+| 정리 기간 | 2026.06.19 ~ 2026.12.17 |
 | 작성자 | 전정재 ([@jjjae0217](https://github.com/jjjae0217)) |
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -17,6 +17,7 @@ Python 기초와 알고리즘부터 SQL, 클라우드 데이터 웨어하우스,
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## 한눈에 보기
@@ -35,7 +36,8 @@ Python 기초와 알고리즘부터 SQL, 클라우드 데이터 웨어하우스,
 | 10 | [머신러닝 실습](10_machine-learning) | 10.22 ~ 11.10 | 회귀·분류, 하이퍼파라미터, Kaggle House Prices·Spaceship Titanic, SQL EDA |
 | 11 | [팀 프로젝트 2: 한·일 출산율 ML](11_project2_fertility-kr-jp) | 11.11 ~ 11.27 | 64개 지역 패널, XGBoost·SHAP, 2026년 예측, Power BI·HTML 대시보드·보고서 |
 | 12 | [Streamlit 대시보드](12_streamlit) | 11.30 ~ 12.08 | 위젯·레이아웃, 캐시·KPI·차트, BigQuery 실시간 조회 대시보드 |
-| 13 | [PyTorch 대비 파이썬 문법](13_pytorch-prep) | 12.09 ~ 12.10 | 클래스·특수 메서드·제너레이터, 순수 파이썬 학습 루프 |
+| 13 | [PyTorch 대비 파이썬 문법](13_pytorch-prep) | 12.09 ~ 12.15 | 클래스·특수 메서드·제너레이터, 순수 파이썬 학습 루프, 층 클래스 조합, with·이터레이터·데코레이터 |
+| 14 | [PyTorch 기초](14_pytorch-basics) | 12.16 ~ 12.17 | Tensor 생성·인덱싱·연산, nn.Linear 선형회귀, 키-체중 예측 과제 |
 
 ## 대표 프로젝트
 
@@ -129,7 +131,7 @@ Streamlit에서 기간을 고르면 BigQuery 공개 데이터를 바로 조회�
 </details>
 
 <details>
-<summary><b>11월 ~ 12월</b> · Kaggle 실전 → 팀 프로젝트 2 → Streamlit → PyTorch 준비</summary>
+<summary><b>11월 ~ 12월</b> · Kaggle 실전 → 팀 프로젝트 2 → Streamlit → PyTorch</summary>
 
 | 날짜 | 내용 | 폴더 |
 |---|---|---|
@@ -143,6 +145,11 @@ Streamlit에서 기간을 고르면 BigQuery 공개 데이터를 바로 조회�
 | 12.08 | Streamlit × BigQuery 이커머스 대시보드 | [12](12_streamlit) |
 | 12.09 | PyTorch 대비 파이썬 문법 1 | [13](13_pytorch-prep) |
 | 12.10 | PyTorch 대비 파이썬 문법 2 | [13](13_pytorch-prep) |
+| 12.11 | 프로젝트 2: 결과 보고서·대시보드 제출 (J4 팀) | [11](11_project2_fertility-kr-jp) |
+| 12.14 | Layer 클래스를 조합해 모델 만들기 | [13](13_pytorch-prep) |
+| 12.15 | with 문, 이터레이터, 제너레이터, 데코레이터 | [13](13_pytorch-prep) |
+| 12.16 | PyTorch Tensor 생성·인덱싱·연산 | [14](14_pytorch-basics) |
+| 12.17 | nn.Linear 선형회귀, 키-체중 예측 과제 | [14](14_pytorch-basics) |
 
 </details>
 
